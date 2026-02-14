@@ -1,5 +1,3 @@
----
-
 # 🚨 Incident Response Report: SSH Brute Force Attempt
 
 **Intern Name:** [Yuvaraj]
